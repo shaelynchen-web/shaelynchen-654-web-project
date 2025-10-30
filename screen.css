@@ -1,0 +1,46 @@
+wrap {max-width: 960px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem;}
+
+card {background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin: 1rem 0;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.08);}
+
+body {background: #f7f7fb;}
+
+work-item {display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 16px;
+  align-items: start;}
+
+work-item img {width: 140px;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);}
+
+h2 {text-align: center;
+  font-size: 2em;      
+  margin: 0.5em 0 0.2em;
+  color: #003366;}
+
+h3 {font-size: 1.8em;    
+  margin: 0.5em 0 0.3em;}
+
+h4 {font-size: 1.5em;    
+  color: #444;
+  margin: 0.5em 0 0.5em;}
+
+table {width: 100%;
+  border-collapse: collapse;
+  border: 2px solid #1b1b1f; 
+  background: #fff;}
+
+th, td {border: 1px solid #999;   
+  padding: 0.6rem 0.8rem;
+  text-align: left;}
+
+thead th {background: #eef2ff;}
