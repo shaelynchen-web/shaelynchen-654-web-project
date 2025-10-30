@@ -1,22 +1,22 @@
-wrap {max-width: 960px;
+.wrap {max-width: 960px;
   margin: 0 auto;
   padding: 1rem 1.25rem;}
 
-card {background: #ffffff;
-  border: 1px solid #e5e7eb;
+.card {background: #ebedf6;
+  border: 1px solid #f5f5f5;
   border-radius: 12px;
   padding: 1.25rem;
   margin: 1rem 0;
   box-shadow: 0 6px 24px rgba(0,0,0,0.08);}
 
-body {background: #f7f7fb;}
+body {background: #e1e1e1;}
 
-work-item {display: grid;
+.work-item {display: grid;
   grid-template-columns: 140px 1fr;
   gap: 16px;
   align-items: start;}
 
-work-item img {width: 140px;
+.work-item img {width: 140px;
   height: auto;
   border-radius: 8px;
   border: 1px solid #ddd;
@@ -43,4 +43,4 @@ th, td {border: 1px solid #999;
   padding: 0.6rem 0.8rem;
   text-align: left;}
 
-thead th {background: #eef2ff;}
+thead th {background: #aeb5cf;}
